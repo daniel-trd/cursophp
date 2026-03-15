@@ -1,0 +1,216 @@
+@charset "UTF-8";
+
+* {
+    font-family: "Poppins", "Verdana", "Geneva", sans-serif;
+    box-sizing: border-box;
+}
+
+/* ELEMENTOS DA INTERFACE */
+
+body {
+    background-color: #F8F9FA;
+    background-image: linear-gradient(180deg, #A8D0E6, #B8EBD0);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #2C698D;
+}
+
+header, main, section, article {
+    max-width: 700px;
+}
+
+header > h1 {
+    color: #2C698D;
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.1);
+}
+
+main, section, article {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 20px rgba(44, 105, 141, 0.15);
+}
+
+footer {
+    width: 100vw;
+    background-color: #2C698D;
+    color: white;
+    text-align: center;
+    margin-top: auto;
+    padding: 10px;
+    font-size: 0.9em;
+}
+
+/* TEXTOS */
+
+p {
+    text-align: justify;
+    line-height: 1.6em;
+    color: #333;
+}
+
+h2, h3, h4 {
+    color: #2C698D;
+    margin-bottom: 10px;
+}
+
+a {
+    color: #2C698D;
+    background-color: rgba(44, 105, 141, 0.1);
+    padding: 0 3px;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: .5px solid #2C698D;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #1B4D63;
+    border-bottom: 2px solid #1B4D63;
+}
+
+/* TABELAS */
+
+table {
+    min-width: 400px;
+    border-spacing: 0;
+    border: 1px solid #A8D0E6;
+    margin: 10px auto;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+table th {
+    background-color: #2C698D;
+    color: white;
+    padding: 8px;
+    text-align: left;
+}
+
+table td {
+    padding: 8px;
+}
+
+table tr:nth-child(odd) {
+    background-color: #E9F5F5;
+}
+
+table tr:nth-child(even) {
+    background-color: #F8F9FA;
+}
+
+/* FORMULÁRIOS */
+
+form {
+    background-color: rgba(168, 208, 230, 0.3);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+form label {
+    display: block;
+    font-size: 0.85em;
+    color: #2C698D;
+    margin-top: 10px;
+}
+
+input[type=text],
+input[type=number],
+input[type=user],
+select,
+input[type=date],
+input[type=email],
+input[type=password],
+input[type=tel] {
+    width: 100%;
+    padding: 12px;
+    font-size: 1em;
+    margin: 8px 0;
+    border: 1px solid #A8D0E6;
+    border-radius: 6px;
+    transition: border-color 0.3s ease;
+}
+
+input:focus {
+    border-color: #2C698D;
+    outline: none;
+}
+
+/* BOTÕES */
+
+input[type=submit] {
+    width: 100%;
+    background-color: #2C698D;
+    color: white;
+    padding: 12px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 6px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+input[type=submit]:hover {
+    background-color: #1B4D63;
+}
+
+input[type=reset] {
+    width: 100%;
+    background-color: #B8EBD0;
+    color: #2C698D;
+    padding: 12px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 6px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+input[type=reset]:hover {
+    background-color: #A8D0E6;
+}
+
+button {
+    width: 100%;
+    background-color: #2C698D;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #1B4D63;
+}
+
+/* FIELDSETS */
+
+fieldset {
+    border: 1px solid #A8D0E6;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+legend {
+    font-size: 0.85em;
+    color: #2C698D;
+    background-color: #E9F5F5;
+    padding: 4px 8px;
+    border-radius: 5px;
+}
+
+ul > li::marker {
+    color: #2C698D;
+}
